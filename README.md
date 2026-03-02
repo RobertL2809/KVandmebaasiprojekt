@@ -1,0 +1,2 @@
+# KVandmebaasiprojekt
+Kahevõistluse andmebaasi projekt kursusekaaslastega
